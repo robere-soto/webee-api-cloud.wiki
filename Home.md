@@ -1,36 +1,43 @@
 # Welcome to the webee-api-cloud wiki!
 
+Requirements:
+
+_* Configure Google App Engine with Maven in Eclipse Environment_
+_* Configure OAUTH permissions_
+_* Configure Firestore from Firebase console_
+
 
 ## 1. Retrieve Device information
 
 **Request**
-GET http://localhost:8080/devices/info?mac=00-14-22-01-23-42
+`GET http://localhost:8080/devices/info?mac=00-14-22-01-23-42`
 
 **Response**
-{
-   "code": "0",
-   "data": {"Timestamp": "Thu Oct 01 12:23:19 ART 2020"},
-   "description": "Success"
-}
+`{`
+   `"code": "0",`
+   `"data": {"Timestamp": "Thu Oct 01 12:23:19 ART 2020"},`
+   `"description": "Success"`
+`}`
 
 ## 2. The device is not registered
 
 **Request**
-GET http://localhost:8080/devices/info?mac=00-14-22-01-23-44
+`GET http://localhost:8080/devices/info?mac=00-14-22-01-23-44`
 
 **Response**
-{
-   "code": "3001",
-   "description": "The device does not exist"
-}
+`{`
+   `"code": "3001",`
+   `"description": "The device does not exist"`
+`}`
 
 ## 3. Register a new device
 **Request**
-POST http://localhost:8080/devices/register?mac=00-14-22-01-23-49
+`POST http://localhost:8080/devices/register?mac=00-14-22-01-23-49`
 
 **Response**
-{
-   "code": "0",
-   "description": "Success"
-}
+`{`
+   `"code": "0",`
+   `"description": "Success"`
+`}`
+
 
