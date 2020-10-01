@@ -50,3 +50,14 @@ _* Configure Firestore from Firebase console_
    `"description": "Success"`
 `}`
 
+## 5. List devices
+**Request**
+`POST http://localhost:8080/devices/list`
+
+**Response**
+`{`
+   `"code": "0",`
+   `"description": "Success"`
+   `"devices": [device1, device2, device3, ... ,deviceN]`
+`}`
+
