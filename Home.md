@@ -3,7 +3,7 @@
 Requirements:
 
 _* Configure Google App Engine with Maven in Eclipse Environment_
-_* Configure OAUTH permissions_
+_* Configure OAUTH permissions from IAM_
 _* Configure Firestore from Firebase console_
 
 
