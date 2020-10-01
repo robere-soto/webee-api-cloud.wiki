@@ -1,0 +1,25 @@
+# Welcome to the webee-api-cloud wiki!
+
+
+## 1. Retrieve Device information
+
+**Request**
+GET http://localhost:8080/devices/info?mac=00-14-22-01-23-42
+
+**Response**
+{
+   "code": "0",
+   "data": {"Timestamp": "Thu Oct 01 12:23:19 ART 2020"},
+   "description": "Success"
+}
+
+## 2. The device is not registered
+
+**Request**
+GET http://localhost:8080/devices/info?mac=00-14-22-01-23-44
+
+**Response**
+{
+   "code": "3001",
+   "description": "The device does not exist"
+}
