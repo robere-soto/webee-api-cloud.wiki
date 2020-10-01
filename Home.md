@@ -52,7 +52,7 @@ _* Configure Firestore from Firebase console_
 
 ## 5. List devices
 **Request**
-`POST http://localhost:8080/devices/list`
+`GET http://localhost:8080/devices/list`
 
 **Response**
 `{`
