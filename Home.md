@@ -40,4 +40,13 @@ _* Configure Firestore from Firebase console_
    `"description": "Success"`
 `}`
 
+## 4. Deregister device
+**Request**
+`POST http://localhost:8080/devices/deregister?mac=00-14-22-01-23-49`
+
+**Response**
+{
+   "code": "0",
+   "description": "Success"
+}
 
