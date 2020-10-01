@@ -23,3 +23,14 @@ GET http://localhost:8080/devices/info?mac=00-14-22-01-23-44
    "code": "3001",
    "description": "The device does not exist"
 }
+
+## 3. Register a new device
+**Request**
+POST http://localhost:8080/devices/register?mac=00-14-22-01-23-49
+
+**Response**
+{
+   "code": "0",
+   "description": "Success"
+}
+
