@@ -57,7 +57,28 @@ _* Configure Firestore from Firebase console_
 **Response**
 `{`
    `"code": "0",`
+   `"devices":    [`
+            `{`
+         `"MacAddress": "00-14-22-01-23-41",`
+         `"Timestamp": "Thu Oct 01 12:23:15 ART 2020"`
+      `},`
+            `{`
+         `"MacAddress": "00-14-22-01-23-41",`
+         `"Timestamp": "Thu Oct 01 12:23:15 ART 2020"`
+      `},`
+            `{`
+         `"MacAddress": "00-14-22-01-23-41",`
+         `"Timestamp": "Thu Oct 01 12:23:15 ART 2020"`
+      `},`
+            `{`
+         `"MacAddress": "00-14-22-01-23-41",`
+         `"Timestamp": "Thu Oct 01 12:23:15 ART 2020"`
+      `},`
+            `{`
+         `"MacAddress": "00-14-22-01-23-41",`
+         `"Timestamp": "Thu Oct 01 12:23:15 ART 2020"`
+      `}`
+   `],`
    `"description": "Success"`
-   `"devices": [device1, device2, device3, ... ,deviceN]`
 `}`
 
