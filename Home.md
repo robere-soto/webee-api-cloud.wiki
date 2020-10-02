@@ -3,6 +3,7 @@
 Requirements:
 
 * Configure Google App Engine with Maven in Eclipse Environment
+* Configure Jetty Web app for local testing
 * Configure OAUTH permissions from IAM
 * Configure Firestore from Firebase console
 
